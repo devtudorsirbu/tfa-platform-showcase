@@ -74,4 +74,4 @@ These are design decisions, not a legal certification.
 - Set the privacy and legal requirements
 - Reviewed and tested the AI coding agents' work
 
-Source code is private. Happy to walk through it on request.
+Source code is private. Try the [demo](https://app.trainingforacro.club/demo), and get in touch on [LinkedIn](https://www.linkedin.com/in/tudorsirbu/) if you'd like to see more.
