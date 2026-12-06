@@ -6,6 +6,8 @@ TFA is the platform I designed for my own business, Training for Acro, which pro
 
 **Status:** In development. Subscription billing is built but not yet switched on.
 
+![Client app: Home, Training and Progress screens](screenshots/client-app.png)
+
 ## Key features
 
 **Coach dashboard**
@@ -14,6 +16,8 @@ TFA is the platform I designed for my own business, Training for Acro, which pro
 - Check-ins, habits, body metrics and progress for each client
 - A small CRM: lead pipeline, tasks and automations
 
+![Coach dashboard: a client's profile with today's session and calendar](screenshots/coach-dashboard.png)
+
 **Client app (PWA)**
 - Installs to the home screen; built mainly for iPhone
 - A workout player with timers and set logging that works offline
@@ -21,6 +25,8 @@ TFA is the platform I designed for my own business, Training for Acro, which pro
 
 **Public skills assessment**
 - An acro skills questionnaire anyone can take; results show as a radar chart and can be saved, reaching the coach as a lead
+
+<img src="screenshots/assessment-results.png" alt="Skills assessment results as a radar chart" width="300">
 
 **Video**
 - The coach uploads exercise videos; clients stream them in workouts and collections
@@ -67,11 +73,5 @@ These are design decisions, not a legal certification.
 - Chose the architecture and stack
 - Set the privacy and legal requirements
 - Reviewed and tested the AI coding agents' work
-
-## Screenshots
-
-![Coach dashboard](screenshots/coach-dashboard.png)
-![Client app](screenshots/client-app.png)
-![Skills assessment results](screenshots/assessment-results.png)
 
 Source code is private. Happy to walk through it on request.
