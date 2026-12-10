@@ -62,6 +62,7 @@ These are design decisions, not a legal certification.
 
 - **Designed with GDPR in mind:** a privacy policy for EU and UK users, and the main database hosted in the EU.
 - **Health data as special-category data:** processed on the client's explicit consent. A client withdraws consent by deleting the data, and deleted readings are erased for good after 30 days.
+- **Erasure on request:** a client asks from Settings to have their account and data erased, and the coach runs the erase.
 - **Least access:** clients read only their own records; the coach account uses two-factor authentication.
 - **Optional wearable data integration:** connected by the client through the provider's own consent screen; daily summaries only, deleted on disconnect.
 - **Kept away from AI:** the AI assistant tools cannot read wearable data, body metrics or food logs, and an automated test checks this.
