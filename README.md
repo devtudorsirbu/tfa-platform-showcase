@@ -2,7 +2,7 @@
 
 TFA is the platform I designed for my own business, Training for Acro, which provides online training to help acrobats get better at acro. I plan and track my clients' training in a dashboard, and they follow it from an app on their phone.
 
-**Live demo:** https://app.trainingforacro.club/demo (made-up data, reset nightly)
+**Live demo:** https://demo.trainingforacro.club/ (made-up data, reset nightly)
 
 **Status:** In development. Subscription billing is built but not yet switched on.
 
